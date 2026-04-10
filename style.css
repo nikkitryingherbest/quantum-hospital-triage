@@ -1,0 +1,140 @@
+body {
+  font-family: 'Press Start 2P', cursive;
+  background-image: linear-gradient(rgba(0, 0, 0, 0.18), rgba(0, 0, 0, 0.18)), url("hospital.jpg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+  margin: 0;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 30px;
+  box-sizing: border-box;
+}
+
+.game-container {
+  width: 100%;
+  max-width: 760px;
+  background: rgba(229, 234, 233, 0.75);
+  padding: 30px;
+  border: 4px solid #222;
+  box-shadow: 8px 8px 0 #222;
+}
+
+h1 {
+  margin: 0 0 16px 0;
+  text-align: center;
+  font-size: 24px;
+  line-height: 1.5;
+}
+
+.subtitle {
+  text-align: center;
+  color: #555;
+  margin-bottom: 24px;
+  font-size: 10px;
+  line-height: 1.8;
+}
+
+.stats {
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+  margin-bottom: 20px;
+  background: #d793bd;
+  padding: 15px;
+  border: 3px solid #222;
+  font-size: 10px;
+  line-height: 1.6;
+}
+
+.patient-box {
+  background: rgba(243, 247, 248, 0.95);
+  border: 3px solid #222;
+  padding: 20px;
+  margin-bottom: 20px;
+  box-shadow: 4px 4px 0 #222;
+}
+
+.patient-box h2 {
+  font-size: 14px;
+  margin: 0 0 18px 0;
+}
+
+.patient-box p {
+  font-size: 10px;
+  line-height: 1.8;
+  margin: 0 0 12px 0;
+}
+
+.buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+button {
+  padding: 14px 16px;
+  border: 3px solid #222;
+  border-radius: 0;
+  cursor: pointer;
+  font-size: 10px;
+  font-family: 'Press Start 2P', cursive;
+  box-shadow: 4px 4px 0 #222;
+  transition: transform 0.08s ease, box-shadow 0.08s ease;
+}
+
+button:hover {
+  transform: translate(2px, 2px);
+  box-shadow: 2px 2px 0 #222;
+}
+
+#diagnoseBtn {
+  background: #65a0c3;
+}
+
+#treatBtn {
+  background: #76c27f;
+}
+
+#stabilizeBtn {
+  background: #d8c267;
+}
+
+#nextBtn {
+  background: #9572bb;
+}
+
+.rules {
+  background: rgba(229, 234, 233, 0.92);
+  padding: 15px;
+  border: 3px solid #222;
+  margin-top: 10px;
+  box-shadow: 3px 4px 0 #222;
+}
+
+.rules h3 {
+  font-size: 12px;
+  margin: 0 0 12px 0;
+}
+
+.rules ul {
+  margin: 0;
+  padding-left: 20px;
+}
+
+.rules li {
+  font-size: 10px;
+  line-height: 1.8;
+}
+
+#message {
+  margin-top: 15px;
+  font-weight: bold;
+  font-size: 10px;
+  line-height: 1.8;
+  color: #b00020;
+}

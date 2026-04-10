@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Quantum Hospital: Triage</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="game-container">
+  <h1>Quantum Hospital: Triage</h1>
+<p class="subtitle">Handle incoming patients under uncertainty.</p>
+<div class="stats">
+  <p><strong>Time:</strong> <span id="time">10</span></p>
+  <p><strong>Saved:</strong> <span id="saved">0</span></p>
+  <p><strong>Lost:</strong> <span id="lost">0</span></p>
+</div>
+    <div class="patient-box">
+      <h2>Incoming Patient</h2>
+      <p><strong>Visible symptoms:</strong> <span id="symptoms">Fever and fatigue</span></p>
+      <p><strong>Condition:</strong> <span id="condition">Unknown</span></p>
+      <p id="message">Choose an action.</p>
+    </div>
+
+    <div class="buttons">
+      <button id="diagnoseBtn">Diagnose</button>
+      <button id="treatBtn">Treat</button>
+      <button id="stabilizeBtn">Stabilize</button>
+      <button id="nextBtn">Next Patient</button>
+    </div>
+
+    <div class="rules">
+      <h3>How it works</h3>
+      <ul>
+        <li>Diagnose reveals the true condition, but costs time.</li>
+        <li>Treat is faster, but risky if you have not diagnosed first.</li>
+        <li>Stabilize is safer, but gives a weaker outcome.</li>
+      </ul>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
