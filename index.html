@@ -11,19 +11,41 @@
 
   <link rel="stylesheet" href="style.css" />
 </head>
+
 <body>
   <div class="game-container">
-  <h1>Quantum Hospital: Triage</h1>
-<p class="subtitle">Handle incoming patients under uncertainty.</p>
-<div class="stats">
-  <p><strong>Time:</strong> <span id="time">10</span></p>
-  <p><strong>Saved:</strong> <span id="saved">0</span></p>
-  <p><strong>Lost:</strong> <span id="lost">0</span></p>
-</div>
+    <h1>Quantum Hospital: Triage</h1>
+    <p class="subtitle">Handle incoming patients under uncertainty.</p>
+
+    <div class="stats">
+      <p><strong>Time:</strong> <span id="time">10</span></p>
+      <p><strong>Saved:</strong> <span id="saved">0</span></p>
+      <p><strong>Lost:</strong> <span id="lost">0</span></p>
+    </div>
+
     <div class="patient-box">
       <h2>Incoming Patient</h2>
+
       <p><strong>Visible symptoms:</strong> <span id="symptoms">Fever and fatigue</span></p>
+      <p><strong>Urgency:</strong> <span id="urgency">Unknown</span></p>
+
+      <div class="urgency-bar-box">
+        <p>Patient stability: <span id="patientStabilityText">100%</span></p>
+        <div class="urgency-bar">
+          <div id="patientStabilityFill"></div>
+        </div>
+      </div>
+
       <p><strong>Condition:</strong> <span id="condition">Unknown</span></p>
+
+      <div class="quantum-panel">
+        <h3>Quantum State Probabilities</h3>
+        <p>Stable: <span id="stableProb">0%</span></p>
+        <p>Infection: <span id="infectionProb">0%</span></p>
+        <p>Critical: <span id="criticalProb">0%</span></p>
+        <p class="shift-line">Next state shift in: <span id="shiftTimer">4</span>s</p>
+      </div>
+
       <p id="message">Choose an action.</p>
     </div>
 
@@ -32,14 +54,20 @@
       <button id="treatBtn">Treat</button>
       <button id="stabilizeBtn">Stabilize</button>
       <button id="nextBtn">Next Patient</button>
+      <button id="restartBtn" class="hidden">Restart Game</button>
     </div>
 
     <div class="rules">
       <h3>How it works</h3>
       <ul>
-        <li>Diagnose reveals the true condition, but costs time.</li>
-        <li>Treat is faster, but risky if you have not diagnosed first.</li>
-        <li>Stabilize is safer, but gives a weaker outcome.</li>
+        <li>Each patient starts in an uncertain state.</li>
+        <li>The probability panel shows possible conditions before diagnosis.</li>
+        <li>The patient state can shift over time until diagnosis happens.</li>
+        <li>The stability bar decreases over time, creating pressure to act.</li>
+        <li>Urgency affects how quickly stability drops and how risky choices become.</li>
+        <li>Diagnose acts like measurement and reveals the true condition.</li>
+        <li>Treating without diagnosis forces collapse and may succeed or fail.</li>
+        <li>Stabilize is safer, but may not be enough for critical cases.</li>
       </ul>
     </div>
   </div>
